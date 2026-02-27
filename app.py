@@ -5,15 +5,13 @@ from email.message import EmailMessage
 from dotenv import load_dotenv
 
 load_dotenv()
-print("EMAIL_ADDRESS:", os.getenv("EMAIL_ADDRESS"))
-print("EMAIL_PASSWORD:", os.getenv("EMAIL_PASSWORD"))
 
 EMAIL_ADDRESS = os.getenv("EMAIL_ADDRESS")
 EMAIL_PASSWORD = os.getenv("EMAIL_PASSWORD")
 ADMIN_EMAIL = os.getenv("ADMIN_EMAIL")
 
-print("EMAIL_ADDRESS:", EMAIL_ADDRESS)
-print("EMAIL_PASSWORD length:", len(EMAIL_PASSWORD) if EMAIL_PASSWORD else None)
+#print("EMAIL_ADDRESS:", EMAIL_ADDRESS)
+#print("EMAIL_PASSWORD length:", len(EMAIL_PASSWORD) if EMAIL_PASSWORD else None)
 
 app = FastAPI()
 
